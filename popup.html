@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="popup.css" />
+  <title>スタイルレンズ</title>
+</head>
+<body>
+  <header class="app-header">
+    <span class="logo">🎨</span>
+    <h1>スタイルレンズ</h1>
+  </header>
+
+  <main>
+    <button id="start" class="btn primary big">🔎 検査モードを開始</button>
+    <p class="hint">
+      開始すると、いまのタブで要素にカーソルを当てて<br>
+      色・フォント・余白を確認・コピーできます。<br>
+      操作はページ右上のパネル、終了は Esc。
+    </p>
+
+    <div id="msg" class="msg" hidden></div>
+  </main>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
